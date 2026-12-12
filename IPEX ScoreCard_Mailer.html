@@ -242,7 +242,7 @@
                     </select>
                 </div>
                 <label style="color: #8892b0; font-size: 0.85em;">Subject Line:</label>
-                <input type="text" id="emailSubject-ait" value="AIT Score Card for {month} 2026">
+                <input type="text" id="emailSubject-ait" value="Your AIT Score Card for {month} 2026">
             </div>
 
             <!-- Manager Filter - AIT -->
@@ -363,7 +363,7 @@
                     </select>
                 </div>
                 <label style="color: #8892b0; font-size: 0.85em;">Subject Line:</label>
-                <input type="text" id="emailSubject-ict" value="ICT Score Card for {month} 2026">
+                <input type="text" id="emailSubject-ict" value="Your ICT Score Card for {month} 2026">
             </div>
 
             <!-- Manager Filter - ICT -->
@@ -484,7 +484,7 @@
                     </select>
                 </div>
                 <label style="color: #8892b0; font-size: 0.85em;">Subject Line:</label>
-                <input type="text" id="emailSubject-sked" value="SKED Score Card for {month} 2026">
+                <input type="text" id="emailSubject-sked" value="Your SKED Score Card for {month} 2026">
             </div>
 
             <!-- Manager Filter - SKED -->
@@ -1033,7 +1033,7 @@
             }
 
             html += `<br><p>Please review your scores and reach out to your manager if you have any questions or concerns.</p>`;
-            
+            html += `<p>Best Regards,<br>Pavan Kumar</p></div>`;
             return html;
         }
 
@@ -1074,7 +1074,7 @@
             const auditHTML = buildAuditTableHTML(tab, login);
             if (auditHTML) bodyPreviewHTML += `<br><strong>Audit Errors:</strong><br>` + auditHTML;
 
-            bodyPreviewHTML += `<br>Please review your scores and reach out to your manager if you have any questions or concerns.
+            bodyPreviewHTML += `<br>Please review your scores and reach out to your manager if you have any questions or concerns.<br><br>Best Regards,<br>Pavan Kumar`;
 
             const fullHTMLBody = buildFullHTMLEmail(tab, name, month, login, row);
 
